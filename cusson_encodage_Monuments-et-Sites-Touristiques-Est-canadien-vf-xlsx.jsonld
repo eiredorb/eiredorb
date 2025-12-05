@@ -1,0 +1,1455 @@
+{
+  "@context":{
+     "identifier":"http://purl.org/dc/terms/identifier",
+     "alternative":"http://purl.org/dc/terms/alternative",
+     "address":"https://schema.org/address",
+     "latitude":"https://schema.org/latitude",
+     "longitude":"https://schema.org/longitude",
+     "description":"https://schema.org/description",
+     "isAccessibleForFree":"https://schema.org/isAccessibleForFree"
+
+},
+
+"@graph":[    {
+      "@id": "https://www.wikidata.org/wiki/Q4718994",
+      "alternative": "Alexander Graham Bell National Historic Site",
+      "description": "Site commémorant l'inventeur du téléphone",
+      "address": ["Baddeck, Nouvelle-Écosse", 
+                        "https://www.wikidata.org/wiki/Q798842"],
+      "latitude": 46.1,
+      "longitude": -60.7542,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q1543478",
+      "alternative": "Algonquin Provincial Park",
+      "description": "Parc provincial du centre de l'Ontario, entre la baie Georgienne (Lac Huron) et la rivière des Outaouais, établi en 1893 (premier parc provincial du Canada)",
+      "address": ["Dwight, Ontario", 
+                        "https://www.wikidata.org/wiki/Q1268459"],
+      "latitude": 45.32726,
+      "longitude": -79.01127,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q125445586",
+      "alternative": "Anne of Green Gables Heritage Place",
+      "description": "Musée consacré à Lucy Maud Montgomery, l'auteure du roman Anne of Green Gables",
+      "address": ["Cavendish, Île-du-Prince-Édouard", 
+                        "https://www.wikidata.org/wiki/Q2943286"],
+      "latitude": 46.49138889,
+      "longitude": -63.37861111,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q887686",
+      "alternative": "Basilique Notre-Dame",
+      "description": "Chef-d'oeuvre néogothique, église-mère de Montréal, la plus vaste de l'archidiocèse de Montréal et la deuxième plus grande église de Montréal",
+      "address": ["Montréal, Québec", 
+                        "https://www.wikidata.org/wiki/Q340"],
+      "latitude": 45.5033426,
+      "longitude": -73.5868411,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q18507255",
+      "alternative": "Beaubears Island",
+      "description": "Île patrimoniale, lieu historique national du Canada, située dans la rivière Miramichi au Nouveau-Brunswick, qui célèbre un chantier naval",
+      "address": ["Miramichi, Nouveau-Brunswick", 
+                        "https://www.wikidata.org/wiki/Q1348913"],
+      "latitude": 47.0225,
+      "longitude": -65.50888889,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q2904080",
+      "alternative": "Biodôme de Montréal",
+      "description": "Musée \"vivant\" situé dans l'ancien vélodrome de Montréal (construit pour les Jeux Olympiques de 1976), contenant plusieurs écosystèmes recréés, dont la forêt tropicale, la forêt boréale, le Golfe du Saint-Laurent et les Pôles Nord et Sud",
+      "address": ["Montréal, Québec", 
+                        "https://www.wikidata.org/wiki/Q340"],
+      "latitude": 45.5033426,
+      "longitude": -73.5868411,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q112083486",
+      "alternative": "Brackley Beach",
+      "description": "Plage tranquille entourée au nord par le Parc national de l'Ïle-du-Prince-Édouard",
+      "address": ["Brackley Beach, Île-du-Prince-Édouard", 
+                        "https://www.wikidata.org/wiki/Q2923374"],
+      "latitude": 46.405806,
+      "longitude": -63.195217,
+      "isAccessibleForFree": "true"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q642700",
+      "alternative": "Cabot Trail",
+      "description": "Route panoramique spectaculaire située dans la section nord de l'Île du Cap-Breton",
+      "address": ["Cape Breton, Nouvelle-Écosse", 
+                        "https://www.wikidata.org/wiki/Q1034291"],
+      "latitude": 46.1667,
+      "longitude": -60.75,
+      "isAccessibleForFree": "true"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q17989829",
+      "alternative": "Canadian Museum of Immigration at Pier 21",
+      "description": "Musée canadien de l'immigration, fondé en 1999",
+      "address": ["Halifax, Nouvelle-Écosse", 
+                        "https://www.wikidata.org/wiki/Q2141"],
+      "latitude": 44.64777778,
+      "longitude": -63.57138889,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q609933",
+      "alternative": "Canyon Sainte-Anne",
+      "description": "Site naturel dont la principale attraction est une imposante chute d'eau de 74 mètres de dénivelé qui gronde entre les parois rocheuses d'un canyon de la rivière Sainte-Anne-du-Nord",
+      "address": ["Beaupré, Québec", 
+                        "https://www.wikidata.org/wiki/Q139027"],
+      "latitude": 47.05,
+      "longitude": -70.9,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q27144750",
+      "alternative": "Cap Tourmente",
+      "description": "Réserve faunique, destinée à protéger les marais à Scirpe d'Amérique, une plante qui constitue l'alimentaiton de l'Oie des neiges lors de ses migrations annuelles",
+      "address": ["Saint-Joachim, Québec", 
+                        "https://www.wikidata.org/wiki/Q3462595"],
+      "latitude": 47.05,
+      "longitude": -70.85,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q253517",
+      "alternative": "Cape Breton Highlands National Park",
+      "description": "Parc national canadien situé dans le nord de l'Île du Cap-Breton, caractérisé par des montagnes et des points de vue spectaculaires",
+      "address": ["Cape Breton, Nouvelle-Écosse", 
+                        "https://www.wikidata.org/wiki/Q1034291"],
+      "latitude": 46.1667,
+      "longitude": -60.75,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q110173751",
+      "alternative": "Cape Breton Miners Museum",
+      "description": "Musée de l'exploitation minière",
+      "address": ["Glace Bay, Nouvelle-Écosse", 
+                        "https://www.wikidata.org/wiki/Q3108251"],
+      "latitude": 46.2,
+      "longitude": -59.9667,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q5034650",
+      "alternative": "Cape Chignecto Coastal Trail",
+      "description": "Sentier côtier sauvage situé dans le Parc national du même nom, réputé pour son littoral spectaculaire ",
+      "address": ["Parrsboro, Nouvelle-Écosse", 
+                        "https://www.wikidata.org/wiki/Q499355"],
+      "latitude": 45.4058,
+      "longitude": -64.3258,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q28375752",
+      "alternative": "Cape d'Or Lighthouse",
+      "description": "Phare historique situé dans un lieu naturel spectaculaire caractérisé par des falaises spectaculaires de 200 m (660 pi) sur son côté ouest et de 30 m (98 pi) sur son côté sud, surplombant les courants de marée dangereux du chenal Minas",
+      "address": ["Advocate Harbour, Nouvelle-Écosse", 
+                        "https://www.wikidata.org/wiki/Q4686890"],
+      "latitude": 45.32694444,
+      "longitude": -64.78138889,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q2937032",
+      "alternative": "Cape Enragé",
+      "description": "Cap avec un phare et un point de vue, situé à peu près à mi-chemin le long du littoral entre les villages de Riverside-Albert et d'Alma, à l'entrée est du parc national Fundy",
+      "address": ["Cap Enragé, Nouveau-Brunswick", 
+                        "https://www.wikidata.org/wiki/Q2937032"],
+      "latitude": 45.61063611,
+      "longitude": -64.77995556,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q18668420",
+      "alternative": "Cape Spear Lighthouse",
+      "description": "Phare le plus à l'est de l'Amérique du Nord",
+      "address": ["St. John's, Terre-Neuve-et-Labrador", 
+                        "https://www.wikidata.org/wiki/Q2082"],
+      "latitude": 47.56138889,
+      "longitude": -52.71194444,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q3533130",
+      "alternative": "Carleton Martello Tower",
+      "description": "Tour historique de la guerre de 1812",
+      "address": ["Saint John, Nouveau-Brunswick", 
+                        "https://www.wikidata.org/wiki/Q203403"],
+      "latitude": 45.2796,
+      "longitude": -66.0628,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q117031932",
+      "alternative": "Casa Loma",
+      "description": "Maison bourgeoise située sur la colline de Davenport à Toronto",
+      "address": ["Toronto, Ontario", 
+                        "https://www.wikidata.org/wiki/Q172"],
+      "latitude": 43.67027778,
+      "longitude": -79.38666667,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q5055009",
+      "alternative": "Cavendish Beach",
+      "description": "Large plage de sable naturel face au golfe du Saint-Laurent, qui s'étend sur 8 kilomètres, depuis l'entrée de la baie de New London à l'ouest jusqu'aux falaises de grès rouge de Cavendish East à l'est",
+      "address": ["Cavendish, Île-du-Prince-Édouard", 
+                        "https://www.wikidata.org/wiki/Q2943286"],
+      "latitude": 46.49138889,
+      "longitude": -63.37861111,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q21619410",
+      "alternative": "Centre de la Biodiversité du Québec",
+      "description": "Centre éducatif sur la biodiversité",
+      "address": ["Bécancour, Québec", 
+                        "https://www.wikidata.org/wiki/Q141542"],
+      "latitude": 46.3333,
+      "longitude": -72.4333,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q2945556",
+      "alternative": "Centre des Sciences de Montréal",
+      "description": "Musée interactif et scientifique",
+      "address": ["Montréal, Québec", 
+                        "https://www.wikidata.org/wiki/Q340"],
+      "latitude": 45.5033426,
+      "longitude": -73.5868411,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q13218869",
+      "alternative": "Centre Historique de Pointe-à-Callière",
+      "description": " Lieu de fondation de Ville-Marie, qui deviendra Montréal",
+      "address": ["Montréal, Québec", 
+                        "https://www.wikidata.org/wiki/Q340"],
+      "latitude": 45.5033426,
+      "longitude": -73.5868411,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q745964",
+      "alternative": "Château Frontenac",
+      "description": "Hôtel emblématique et historique",
+      "address": ["Québec, Québec", 
+                        "https://www.wikidata.org/wiki/Q2145"],
+      "latitude": 46.816111,
+      "longitude": -71.224167,
+      "isAccessibleForFree": "true"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q1946396",
+      "alternative": "Chute Montmorency",
+      "description": " Chute d'eau située a l'embouchure de la rivière Montmorency, où celle-ci se déverse par le rivage en falaise dans le fleuve Saint-Laurent, vis-à-vis de l'extrémité ouest de l'Île d'Orléans",
+      "address": ["Québec, Québec", 
+                        "https://www.wikidata.org/wiki/Q2145"],
+      "latitude": 46.816111,
+      "longitude": -71.224167,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q113370973",
+      "alternative": "Chutes de Plaisance",
+      "description": "Chutes pittoresques, composées de trois sauts[1] et d’un dénivelé de 63 mètres, se trouvent sur le cours de la rivière de la Petite Nation, dans le parc national de Plaisance",
+      "address": ["Plaisance, Québec", 
+                        "https://www.wikidata.org/wiki/Q3391043"],
+      "latitude": 45.6167,
+      "longitude": -75.1167,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q134883",
+      "alternative": "CN Tower",
+      "description": "Tour d'observation emblématique",
+      "address": ["Toronto, Ontario", 
+                        "https://www.wikidata.org/wiki/Q172"],
+      "latitude": 43.67027778,
+      "longitude": -79.38666667,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q865076",
+      "alternative": "Confederation Bridge",
+      "description": "Pont reliant l'Île-du-Prince-Édouard au Nouveau-Brunswick",
+      "address": ["Borden-Carleton, Île-du-Prince-Édouard", 
+                        "https://www.wikidata.org/wiki/Q2910716"],
+      "latitude": 46.25,
+      "longitude": -63.68333333,
+      "isAccessibleForFree": "true"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q5159778",
+      "alternative": "Confederation Centre of the Arts",
+      "description": "Centre culturel consacré aux arts visuels et au spectacle",
+      "address": ["Charlottetown, Île-du-Prince-Édouard", 
+                        "https://www.wikidata.org/wiki/Q2127"],
+      "latitude": 46.23527778,
+      "longitude": -63.12666667,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q5211759",
+      "alternative": "Dalvay-by-the-Sea",
+      "description": "Site historique national et hôtel",
+      "address": ["Dalvay, Île-du-Prince-Édouard", 
+                        "https://www.wikidata.org/wiki/Q112083416"],
+      "latitude": 46.41138889,
+      "longitude": -63.06638889,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q28456534",
+      "alternative": "Fisheries Museum of the Atlantic",
+      "description": "Musée dédié à l'histoire de la pêche",
+      "address": ["Lunenburg, Nouvelle-Écosse", 
+                        "https://www.wikidata.org/wiki/Q105441"],
+      "latitude": 44.3775,
+      "longitude": -64.315,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q63966851",
+      "alternative": "Fjord du Saguenay",
+      "description": "Rivière (fjord) au Québec qui prend sa source dans le lac Saint-Jean et se jette dans la section maritime du fleuve Saint-Laurent, un parcours ouest-nord-ouest à est-sud-est de 155 km",
+      "address": ["Saguenay, Québec", 
+                        "https://www.wikidata.org/wiki/Q139229"],
+      "latitude": 48.4167,
+      "longitude": -71.0667,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q844533",
+      "alternative": "Fort Beauséjour National Historic Site",
+      "description": "Fort historique de l'époque coloniale",
+      "address": ["Aulac, Nouveau-Brunswick", 
+                        "https://www.wikidata.org/wiki/Q3303432"],
+      "latitude": 45.871,
+      "longitude": -64.2789,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q2277786",
+      "alternative": "Fort Chambly",
+      "description": "Fort situé sur la rive ouest de la rivière Richelieu au Québec au pied des rapides de Chambly, l'un des plus importants vestiges de l’architecture militaire des XVIIe et XVIIIe siècles",
+      "address": ["Chambly, Québec", 
+                        "https://www.wikidata.org/wiki/Q142069"],
+      "latitude": 45.45,
+      "longitude": -73.2833,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q27675579",
+      "alternative": "Fortifications de Québec",
+      "description": "Système de fortifications qui furent érigées dans la ville de Québec sous les régimes coloniaux français et anglais",
+      "address": ["Québec, Québec", 
+                        "https://www.wikidata.org/wiki/Q2145"],
+      "latitude": 46.816111,
+      "longitude": -71.224167,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q1474238",
+      "alternative": "Fundy National Park",
+      "description": "Parc national et sentiers de randonnée",
+      "address": ["Alma, Nouveau-Brunswick", 
+                        "https://www.wikidata.org/wiki/Q2645708"],
+      "latitude": 45.60194444,
+      "longitude": -64.94333333,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q3559232",
+      "alternative": "Georges Island National Historic Site",
+      "description": "Île historique au large du port d'Halifax, fréquentée depuis des millénaires par les peuples amérindiens",
+      "address": ["Halifax, Nouvelle-Écosse", 
+                        "https://www.wikidata.org/wiki/Q2141"],
+      "latitude": 44.64777778,
+      "longitude": -63.57138889,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q1542630",
+      "alternative": "Grand Manan Island",
+      "description": "Île avec sentiers et plages",
+      "address": ["Grand Manan, Nouveau-Brunswick", 
+                        "https://www.wikidata.org/wiki/Q54801369"],
+      "latitude": 44.69805556,
+      "longitude": -66.82222222,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q257598",
+      "alternative": "Gros Morne National Park",
+      "description": "Site classé UNESCO avec fjords",
+      "address": ["Rocky Harbour, Terre-Neuve-et-Labrador", 
+                        "https://www.wikidata.org/wiki/Q3438021"],
+      "latitude": 49.5924,
+      "longitude": -57.91764444,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q113352644",
+      "alternative": "Grotte de Saint-Elzéar",
+      "description": "Grotte naturelle de plus de 230 000 ans (donc plus vieille grotte du Québec), ouverte au public depuis 1990",
+      "address": ["Saint-Elzéar, Québec", 
+                        "https://www.wikidata.org/wiki/Q3462112"],
+      "latitude": 46.406505,
+      "longitude": -71.060387,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q22589543",
+      "alternative": "Halifax Citadel National Historic Site",
+      "description": "Fortification et site historique",
+      "address": ["Halifax, Nouvelle-Écosse", 
+                        "https://www.wikidata.org/wiki/Q2141"],
+      "latitude": 44.64777778,
+      "longitude": -63.57138889,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q4901477",
+      "alternative": "Halifax Public Gardens",
+      "description": "Jardins publics de l'Époque victorienne créés en 1867, l'année de la constitution de la Confédération canadienne, et situés à Halifax en Nouvelle-Écosse",
+      "address": ["Halifax, Nouvelle-Écosse", 
+                        "https://www.wikidata.org/wiki/Q2141"],
+      "latitude": 44.64777778,
+      "longitude": -63.57138889,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q1627589",
+      "alternative": "Hopewell Rocks",
+      "description": "Rochers sculptés par les marées, compris dans un parc provincial du même nom",
+      "address": ["Hopewell Cape, Nouveau-Brunswick", 
+                        "https://www.wikidata.org/wiki/Q5900322"],
+      "latitude": 45.84769444,
+      "longitude": -64.57633333,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q111392404",
+      "alternative": "Hôtel-Musée Premières Nations",
+      "description": "Établissement hôtelier de catégorie quatre étoiles situé sur la réserve amérindienne de Wendake, au Québec, ayant pour but de préserver la culture Hurons-Wendat",
+      "address": ["Wendake, Québec", 
+                        "https://www.wikidata.org/wiki/Q3567224"],
+      "latitude": 46.86147222,
+      "longitude": -71.35711111,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q128172",
+      "alternative": "Île d'Orléans",
+      "description": "Île historique et pittoresque, situé dans le fleuve Saint-Laurent à environ 5km en aval du centre-ville de la ville de Québec",
+      "address": ["Québec, Québec", 
+                        "https://www.wikidata.org/wiki/Q2145"],
+      "latitude": 46.816111,
+      "longitude": -71.224167,
+      "isAccessibleForFree": "true"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q3316243",
+      "alternative": "Île Miscou",
+      "description": "Île reconnue pour ses plages et sa tranquillité",
+      "address": ["Île Miscou, Nouveau-Brunswick", 
+                        "https://www.wikidata.org/wiki/Q3316243"],
+      "latitude": 47.95,
+      "longitude": -64.5333,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q22338730",
+      "alternative": "Îles de Boucherville",
+      "description": "Chapelet d'îles sur le Saint-Laurent, à Boucherville, sur la rive-sud de Montréal, autrefois utilisées pour l'agriculture et la villégiature et maintenant parc fluvial",
+      "address": ["Boucherville, Québec", 
+                        "https://www.wikidata.org/wiki/Q141924"],
+      "latitude": 45.6,
+      "longitude": -73.45,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q894652",
+      "alternative": "Jardin Botanique de Montréal",
+      "description": "Jardin botanique de renommée mondiale",
+      "address": ["Montréal, Québec", 
+                        "https://www.wikidata.org/wiki/Q340"],
+      "latitude": 45.5033426,
+      "longitude": -73.5868411,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q1683453",
+      "alternative": "Jardins de Métis",
+      "description": "Jardins à l'anglaise situés à Grand-Métis au Québec, ouverts au public depuis 1962, devenus un lieu historique national en 1995 et reconnus internationalement comme une œuvre exceptionnelle d’art horticole",
+      "address": ["Grand-Métis, Québec", 
+                        "https://www.wikidata.org/wiki/Q3113451"],
+      "latitude": 48.63333333,
+      "longitude": -68.13333333,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q1439433",
+      "alternative": "Joggins Fossil Cliffs",
+      "description": "Falaises fossilisées classées UNESCO",
+      "address": ["Joggins, Nouvelle-Écosse", 
+                        "https://www.wikidata.org/wiki/Q1070033"],
+      "latitude": 45.6919,
+      "longitude": -64.4436,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q795176",
+      "alternative": "Kejimkujik National Park",
+      "description": "Parc national avec forêts anciennes",
+      "address": ["Kejimkujik, Nouvelle-Écosse", 
+                        "https://www.wikidata.org/wiki/Q795176"],
+      "latitude": 44.3992,
+      "longitude": -65.2183,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q862260",
+      "alternative": "Kouchibouguac National Park",
+      "description": "Parc national côtier",
+      "address": ["Richibucto, Nouveau-Brunswick", 
+                        "https://www.wikidata.org/wiki/Q116371333"],
+      "latitude": 46.68333333,
+      "longitude": -64.86666667,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q3215044",
+      "alternative": "Lac Massawippi",
+      "description": "Plan d'eau dont l'embouchure est situé dans la municipalité de North Hatley, dans la municipalité régionale de comté (MRC) de Memphrémagog, dans la région administrative de l'Estrie, au Québec",
+      "address": ["North Hatley, Québec", 
+                        "https://www.wikidata.org/wiki/Q3344131"],
+      "latitude": 45.2833,
+      "longitude": -71.9667,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q3202121",
+      "alternative": "L'Anse-Saint-Jean",
+      "description": "Village situé dans le fjordu du Saguenay, faisant partie de l'Association des plus beaux villages du Québec",
+      "address": ["L'Anse-Saint-Jean, Québec", 
+                        "https://www.wikidata.org/wiki/Q78625943"],
+      "latitude": 48.2333,
+      "longitude": -70.2,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q3125393",
+      "alternative": "Lieu historique national de Port-Royal",
+      "description": "Lieu historique national du Canada qui comporte une reconstruction de l’Habitation, l’un des premiers établissements européens en Amérique du Nord, où Samuel de Champlain a vécu en 1605",
+      "address": ["Port Royal, Nouvelle-Écosse", 
+                        "https://www.wikidata.org/wiki/Q2220143"],
+      "latitude": 44.6834,
+      "longitude": -65.6173,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q6704222",
+      "alternative": "Lunenburg Historic District",
+      "description": "Ville historique classée UNESCO",
+      "address": ["Lunenburg, Nouvelle-Écosse", 
+                        "https://www.wikidata.org/wiki/Q105441"],
+      "latitude": 44.3775,
+      "longitude": -64.315,
+      "isAccessibleForFree": "true"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q7749561",
+      "alternative": "Magnetic Hill",
+      "description": "Colline magnétique légendaire",
+      "address": ["Moncton, Nouveau-Brunswick", 
+                        "https://www.wikidata.org/wiki/Q457334"],
+      "latitude": 46.093333,
+      "longitude": -64.775,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q3278833",
+      "alternative": "Maison Lamontagne",
+      "description": "Maison à colombages pierroté qui abrite aujourd'hui un musée sur le mode de vie en Nouvelle-France",
+      "address": ["Rimouski, Québec", 
+                        "https://www.wikidata.org/wiki/Q1336"],
+      "latitude": 48.45,
+      "longitude": -68.53333333,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q6765824",
+      "alternative": "Maritime Museum of the Atlantic",
+      "description": "Musée maritime interactif",
+      "address": ["Halifax, Nouvelle-Écosse", 
+                        "https://www.wikidata.org/wiki/Q2141"],
+      "latitude": 44.64777778,
+      "longitude": -63.57138889,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q788097",
+      "alternative": "Mont Mégantic",
+      "description": "Montagne centrale du massif du Mont-Mégantic, une montérégienne située en Estrie au Québec, comportant un observatoire à son sommet",
+      "address": ["Notre-Dame-des-Bois, Québec", 
+                        "https://www.wikidata.org/wiki/Q543704"],
+      "latitude": 45.4,
+      "longitude": -71.06666667,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q3322289",
+      "alternative": "Mont Rigaud",
+      "description": "Colline dans la municipalité régionale du comté de Vaudreuil-Soulanges au Québec, où l'on peut s'adonner à la randonnée et au vélo de montagne",
+      "address": ["Rigaud, Québec", 
+                        "https://www.wikidata.org/wiki/Q3431913"],
+      "latitude": 45.4833,
+      "longitude": -74.3,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q15629705",
+      "alternative": "Mont Saint-Hilaire",
+      "description": "Réserve naturelle, l'une des dix collines Montérégiennes, et qui fait partie de l'aire centrale de la réserve de biosphère du mont Saint-Hilaire",
+      "address": ["Mont-Saint-Hilaire, Québec", 
+                        "https://www.wikidata.org/wiki/Q139406"],
+      "latitude": 45.5607,
+      "longitude": -73.1887,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q3325627",
+      "alternative": "Moulin de la Chevrotière",
+      "description": "Moulin historique, l'un des derniers moulins à eau du Québec",
+      "address": ["Deschambault, Québec", 
+                        "https://www.wikidata.org/wiki/Q985593"],
+      "latitude": 46.65,
+      "longitude": -71.93333333,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q3329402",
+      "alternative": "Musée Acadien du Québec",
+      "description": "Lieu d'histoire et d'ethnologie, relatant la vie des Acadiens du Québec",
+      "address": ["Bonaventure, Québec", 
+                        "https://www.wikidata.org/wiki/Q141627"],
+      "latitude": 48.05,
+      "longitude": -65.4833,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q2235294",
+      "alternative": "Musée d'Art Contemporain",
+      "description": "Fondé à Montréal en 1964, premier musée canadien entièrement consacré à l'art contemporain",
+      "address": ["Montréal, Québec", 
+                        "https://www.wikidata.org/wiki/Q340"],
+      "latitude": 45.5033426,
+      "longitude": -73.5868411,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q1705530",
+      "alternative": "Musée de la Civilisation",
+      "description": "Musée sur l'histoire et la culture québécoise, constitué d'un important fonds d'objets, d'archives et de livres d'intérêt ethnographique et historique",
+      "address": ["Québec, Québec", 
+                        "https://www.wikidata.org/wiki/Q2145"],
+      "latitude": 46.816111,
+      "longitude": -71.224167,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q535035",
+      "alternative": "Musée de l'Holocauste Montréal",
+      "description": "Musée mémorial, consacré à sensibilier les gents de tous âtes et de tous milieux sur l'Holocauste, l'antisémistime, le racisme, la haine et l'indifférence",
+      "address": ["Montréal, Québec", 
+                        "https://www.wikidata.org/wiki/Q340"],
+      "latitude": 45.5033426,
+      "longitude": -73.5868411,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q860812",
+      "alternative": "Musée des Beaux-Arts de Montréal",
+      "description": "Musée d'art classique et contemporain, consacré à la promotion du patrimoine artistique québécois, canadien et international",
+      "address": ["Montréal, Québec", 
+                        "https://www.wikidata.org/wiki/Q340"],
+      "latitude": 45.5033426,
+      "longitude": -73.5868411,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q3330347",
+      "alternative": "Musée du Fjord",
+      "description": "Musée régional dont le thème central est le fjord du Saguenay",
+      "address": ["La Baie, Québec", 
+                        "https://www.wikidata.org/wiki/Q2090352"],
+      "latitude": 48.3334,
+      "longitude": -70.8804,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q23303411",
+      "alternative": "Musée Maritime de Charlevoix",
+      "description": "Complexe muséal maritime comprenant une vieille scierie, un atelier et magasin du chantier, des bateaux historiques, un Parc des navigateurs et un sentier (de la Forêt marine)",
+      "address": ["Baie-Saint-Paul, Québec", 
+                        "https://www.wikidata.org/wiki/Q139231"],
+      "latitude": 47.45,
+      "longitude": -70.5,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q34221",
+      "alternative": "Niagara Falls",
+      "description": "Chutes emblématiques du sud de l'Ontario, les plus puissantes d'Amérique du Nord et parmi les plus connues à travers le monde",
+      "address": ["Niagara Falls, Ontario", 
+                        "https://www.wikidata.org/wiki/Q274120"],
+      "latitude": 43.11666667,
+      "longitude": -79.06666667,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q3348388",
+      "alternative": "Observatoire de la Capitale",
+      "description": "Point d'observation de la ville de Québec, au 31e étage et dernier étage de l'édifice Marie-Guyart, sur la colline parlementaire de Québec, offrant une vue imprenable sur la ville",
+      "address": ["Québec, Québec", 
+                        "https://www.wikidata.org/wiki/Q2145"],
+      "latitude": 46.816111,
+      "longitude": -71.224167,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q7131350",
+      "alternative": "Panmure Island Beach",
+      "description": "Plage idyllique située sur une île au large des côtes de l'Ïle-du-Prince-Édouard",
+      "address": ["Panmure Island, Île-du-Prince-Édouard", 
+                        "https://www.wikidata.org/wiki/Q7131350"],
+      "latitude": 46.1406,
+      "longitude": -62.4961,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q3364198",
+      "alternative": "Parc de la Chute-Montmorency",
+      "description": "Chute d'eau spectaculaire située à l'embouchure de la rivière Montmorency, où elle se déverse par le rivage en falaise dans le fleuve Saint-Laurent, vis-à-vis de l'extrémité ouest de l'Île d'Orléans",
+      "address": ["Québec, Québec", 
+                        "https://www.wikidata.org/wiki/Q2145"],
+      "latitude": 46.816111,
+      "longitude": -71.224167,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q113007980",
+      "alternative": "Parc de la Pointe-Taylor",
+      "description": "Parc national côtier dans la vallée de la rivière Jacques-Cartier au Québec, possédant plus de 100 km de sentiers pédestres et une forêt boréale dense sur les hauts plateaux du parc",
+      "address": ["New Richmond, Québec", 
+                        "https://www.wikidata.org/wiki/Q142295"],
+      "latitude": 48.1667,
+      "longitude": -65.8667,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q2401259",
+      "alternative": "Parc des Appalaches",
+      "description": "Parc régional offrant une gamme d'activités en plein air dont 140 kilomètres de sentiers de randonnée",
+      "address": ["Saint-Paul-de-Montminy, Québec", 
+                        "https://www.wikidata.org/wiki/Q3463111"],
+      "latitude": 46.7333,
+      "longitude": -70.3667,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q22478828",
+      "alternative": "Parc des Chutes Dorwin",
+      "description": "Site récréotouristique situé le long de la rive nord de la rivière Ouareau, dans la municipalité de Rawdon, où se trouvent des chutes, des sentiers de randonnée, une aire de pique-nique et des belvédères d'observation avec vue panoramique ",
+      "address": ["Rawdon, Québec", 
+                        "https://www.wikidata.org/wiki/Q3420451"],
+      "latitude": 46.04222222,
+      "longitude": -73.70722222,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q205036",
+      "alternative": "Parc du Mont-Royal",
+      "description": "Parc urbain emblématique de la métropole québécoise",
+      "address": ["Montréal, Québec", 
+                        "https://www.wikidata.org/wiki/Q340"],
+      "latitude": 45.5033426,
+      "longitude": -73.5868411,
+      "isAccessibleForFree": "true"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q3377292",
+      "alternative": "Parc Linéaire Le P'tit Train du Nord",
+      "description": "Piste cyclable et de randonnée, plus long parc linéaire au Canada et un segment cyclable de la Route Verte 2 dans la région des Laurentides, au Québec",
+      "address": ["Mont-Tremblant, Québec", 
+                        "https://www.wikidata.org/wiki/Q142082"],
+      "latitude": 46.1167,
+      "longitude": -74.6,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q1631583",
+      "alternative": "Parc national de la Jacques-Cartier",
+      "description": "Parc naturel de rivière et montagnes",
+      "address": ["Québec, Québec", 
+                        "https://www.wikidata.org/wiki/Q2145"],
+      "latitude": 46.816111,
+      "longitude": -71.224167,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q1798539",
+      "alternative": "Parc National de la Mauricie",
+      "description": "Parc national dans la région de la Mauricie, au Québec, dont la mission est de protéger un échantillon représentatif du bouclier canadien et offrant des sentiers et des plans d'eau",
+      "address": ["Shawinigan, Québec", 
+                        "https://www.wikidata.org/wiki/Q141980"],
+      "latitude": 46.5667,
+      "longitude": -72.75,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q1329151",
+      "alternative": "Parc national de la Yamaska",
+      "description": "Parc national et réserve naturelle, située aux abords de la rivière Yamaska, près de Granby, au Québec",
+      "address": ["Granby, Québec", 
+                        "https://www.wikidata.org/wiki/Q141881"],
+      "latitude": 45.4,
+      "longitude": -72.73333333,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q745054",
+      "alternative": "Parc national de l'Île-Bonaventure-et-du-Rocher-Percé",
+      "description": "Parc insulaire et faune aviaire, comprenant le rocher Percé et l'ïle Bonaventure, qui héberge la plus importante colonie de fous de Bassans au monde",
+      "address": ["Percé, Québec", 
+                        "https://www.wikidata.org/wiki/Q141991"],
+      "latitude": 48.53333333,
+      "longitude": -64.21666667,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q631128",
+      "alternative": "Parc National de Miguasha",
+      "description": "Parc de protection d'un site fossilifère du Québec",
+      "address": ["Nouvelle, Québec", 
+                        "https://www.wikidata.org/wiki/Q3345150"],
+      "latitude": 48.13333333,
+      "longitude": -66.31666667,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q1145575",
+      "alternative": "Parc National des Hautes-Gorges-de-la-Rivière-Malbaie",
+      "description": "Parc national du Québec d'une superficie de 224,9 km2, accessible depuis le village de Saint-Aimé-des-Lacs, comprenant une vallée profonde entre de hautes montagnes qui présentent des parois escarpées de plus de 800 mètres de hauteur",
+      "address": ["La Malbaie, Québec", 
+                        "https://www.wikidata.org/wiki/Q142113"],
+      "latitude": 47.65,
+      "longitude": -70.15,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q170269",
+      "alternative": "Parc National du Bic",
+      "description": "Parc national du Québec situé à 15 km à l'ouest de Rimouski, d’une superficie de 33,2 km2, qui comprend une section découpée de la côte de l'estuaire du Saint-Laurent comptant une douzaine de baies et un relief accidenté culminant au pic Champlain à 346 mètres d'altitude",
+      "address": ["Rimouski, Québec", 
+                        "https://www.wikidata.org/wiki/Q1336"],
+      "latitude": 48.45,
+      "longitude": -68.53333333,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q1437338",
+      "alternative": "Parc national Forillon",
+      "description": "Parc national du Canada de 244,8 km2 situé dans la région de la Gaspésie au Québec, comprenant des forêts, une côte maritime, des marais salants, des dunes, des falaises, une plage ainsi que l'extrémité nord des Appalaches québécoises",
+      "address": ["Gaspé, Québec", 
+                        "https://www.wikidata.org/wiki/Q141903"],
+      "latitude": 48.831044,
+      "longitude": -64.484439,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q113995207",
+      "alternative": "Parc Nature Pointe-aux-Outardes",
+      "description": "Réserve ornithologique longeant les berges du Fleuve Saint-Laurent, fréquenté par plus de 200 espèces d'oiseaux",
+      "address": ["Baie-Comeau, Québec", 
+                        "https://www.wikidata.org/wiki/Q139654"],
+      "latitude": 49.21666667,
+      "longitude": -68.15,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q3363875",
+      "alternative": "Parc Oméga",
+      "description": "Réserve faunique et parc animalier situé dans la région de l'Outatouais au Québec, qui permet d'observer de nombreuses espèces d'animaux sauvages de la faune nore-américaine, lors d'une visite qui se fait principalement en voiture",
+      "address": ["Montebello, Québec", 
+                        "https://www.wikidata.org/wiki/Q1945995"],
+      "latitude": 45.65,
+      "longitude": -74.9333,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q113008628",
+      "alternative": "Parc Régional de la Rivière-du-Nord",
+      "description": "Parc régional pour activités plein air, qui comporte des chutes ainsi que les vestiges d'une ancienne pulperie et d'un ancien barrage hydro-électrique",
+      "address": ["Saint-Jérôme, Québec", 
+                        "https://www.wikidata.org/wiki/Q141724"],
+      "latitude": 45.78333333,
+      "longitude": -74,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q22491000",
+      "alternative": "Parlee Beach",
+      "description": "Plage de sable située dans un parc provincial du même nom",
+      "address": ["Pointe-du-Chêne, Nouveau-Brunswick", 
+                        "https://www.wikidata.org/wiki/Q3393526"],
+      "latitude": 46.236882,
+      "longitude": -64.509358,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q1589289",
+      "alternative": "Parliament Hill",
+      "description": "Zone de terres de la Couronne située sur la rive sud de la rivière des Outaouais qui abrite le Parlement du Canada dans le centre-ville d'Ottawa, en Ontario, et appelée \"Colline parlementaire\" en français",
+      "address": ["Ottawa, Ontario", 
+                        "https://www.wikidata.org/wiki/Q1930"],
+      "latitude": 45.42472222,
+      "longitude": -75.695,
+      "isAccessibleForFree": "true"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q60680755",
+      "alternative": "Peake's Wharf",
+      "description": "Quartier commercial sur un quai historique dans la ville de Charlottetown, à l'Île-du-Prince-Édouard",
+      "address": ["Charlottetown, Île-du-Prince-Édouard", 
+                        "https://www.wikidata.org/wiki/Q2127"],
+      "latitude": 46.23527778,
+      "longitude": -63.12666667,
+      "isAccessibleForFree": "true"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q1821453",
+      "alternative": "Peggy's Cove Lighthouse",
+      "description": "Phare pittoresque sur la côte de la Nouvelle-Écosse, une des attractions importantes sur le sentier touristique des phares (Lighthouse Trail scenic drive)",
+      "address": ["Peggy's Cove, Nouvelle-Écosse", 
+                        "https://www.wikidata.org/wiki/Q1021695"],
+      "latitude": 44.49277778,
+      "longitude": -63.9175,
+      "isAccessibleForFree": "true"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q3378198",
+      "alternative": "Phare de Cap-des-Rosiers",
+      "description": "Phare historique construit entre 1854 et 1858, d'une hauteur de 34 mètres, le plus haut phare du Canada",
+      "address": ["Gaspé, Québec", 
+                        "https://www.wikidata.org/wiki/Q141903"],
+      "latitude": 48.831044,
+      "longitude": -64.484439,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q39858",
+      "alternative": "Phare de Pointe-au-Père",
+      "description": "Phare historique situé à Rimouski, au Québec, principal bâtiment de la station d'aide à la navigation de Point-au-Père",
+      "address": ["Rimouski, Québec", 
+                        "https://www.wikidata.org/wiki/Q1336"],
+      "latitude": 48.45,
+      "longitude": -68.53333333,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q2726825",
+      "alternative": "Plaines d'Abraham",
+      "description": "Site historique national, où s'est déroulée la bataille des Plaines d'Abraham, qui entraîna la capitulation de Québec au profit des Britanniques",
+      "address": ["Québec, Québec", 
+                        "https://www.wikidata.org/wiki/Q2145"],
+      "latitude": 46.816111,
+      "longitude": -71.224167,
+      "isAccessibleForFree": "true"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q2100784",
+      "alternative": "Point Pleasant Park",
+      "description": "Grand parc urbain de 75 hectares situé à Halifax",
+      "address": ["Halifax, Nouvelle-Écosse", 
+                        "https://www.wikidata.org/wiki/Q2141"],
+      "latitude": 44.64777778,
+      "longitude": -63.57138889,
+      "isAccessibleForFree": "true"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q1427489",
+      "alternative": "Pont de Québec",
+      "description": "Pont mixte ferroviaire et routier qui traverse le fleuve Saint-Laurent entre les villes de Québec (rive nord) et de Lévis (rive), emblématique de la ville de Québec",
+      "address": ["Québec, Québec", 
+                        "https://www.wikidata.org/wiki/Q2145"],
+      "latitude": 46.816111,
+      "longitude": -71.224167,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q1314367",
+      "alternative": "Prince Edward Island National Park",
+      "description": "Petit parc national côtier (27 km2) situé dans le nord de l'île du même nom",
+      "address": ["Cavendish, Île-du-Prince-Édouard", 
+                        "https://www.wikidata.org/wiki/Q2943286"],
+      "latitude": 46.49138889,
+      "longitude": -63.37861111,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q3457207",
+      "alternative": "Réserve Faunique de Papineau-Labelle",
+      "description": "Réserve faunique située entre les régions de l'Outaouais et des Laurentides, au Québec, qui a pour mission de ocnserver, mettre en valeur et utiliser la ressource faunique",
+      "address": ["Papineauville, Québec", 
+                        "https://www.wikidata.org/wiki/Q3362915"],
+      "latitude": 45.6167,
+      "longitude": -75.0167,
+      "isAccessibleForFree": "true"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q2967745",
+      "alternative": "Reversing Falls Rapids",
+      "description": "Série de rapides sur le fleuve Saint-Jean, au Nouveau-Brunswick, là où le fleuve se jette dans la baie de Fundy à travers un gorge étroite dans le centre de la ville, et où l'écoulement du fleuve change de direction lors des marées",
+      "address": ["Saint John, Nouveau-Brunswick", 
+                        "https://www.wikidata.org/wiki/Q203403"],
+      "latitude": 45.2796,
+      "longitude": -66.0628,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q14875406",
+      "alternative": "Ripley's Aquarium of Canada",
+      "description": "Aquarium moderne au centre-ville de Toronto abritant plus de 20 000 spécimens d'eau douce et d'eau salée de plus de 450 espèces",
+      "address": ["Toronto, Ontario", 
+                        "https://www.wikidata.org/wiki/Q172"],
+      "latitude": 43.67027778,
+      "longitude": -79.38666667,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q649250",
+      "alternative": "Royal Ontario Museum",
+      "description": "Musée de culture mondiale et d'histoire naturelle au centre-ville de Toronto, abritant plus de six millions d'objets",
+      "address": ["Toronto, Ontario", 
+                        "https://www.wikidata.org/wiki/Q172"],
+      "latitude": 43.67027778,
+      "longitude": -79.38666667,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q115064851",
+      "alternative": "Sentier des Caps",
+      "description": "Réseau de sentiers pédestres dans la région de Charlevoix qui offre des vues uniques sur le fleuve Saint-Laurent, de l'archipel de Montmagny jusqu'à l'île-aux-Coudres",
+      "address": ["Saint-Tite-des-Caps, Québec", 
+                        "https://www.wikidata.org/wiki/Q641713"],
+      "latitude": 47.1333,
+      "longitude": -70.7667,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q7504536",
+      "alternative": "Shubenacadie Wildlife Park",
+      "description": "Parc animalier, endroit protégé pour les canards Ducks Unlimited et centre d'information ouvert à l'année",
+      "address": ["Shubenacadie, Nouvelle-Écosse", 
+                        "https://www.wikidata.org/wiki/Q3482626"],
+      "latitude": 45.0899,
+      "longitude": -63.4175,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q245680",
+      "alternative": "Signal Hill National Historic Site",
+      "description": "Colline surplombant la ville de Saint-Jean de Terre-Neuve, siège de plusieurs fortifications qui se sont succédé depuis le XVIIe siècle, offrant une vue panoramique",
+      "address": ["St. John's, Terre-Neuve-et-Labrador", 
+                        "https://www.wikidata.org/wiki/Q2082"],
+      "latitude": 47.56138889,
+      "longitude": -52.71194444,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q1717492",
+      "alternative": "Site Archéologique Droulers-Tsiionhiakwatha",
+      "description": "Site archéologique d'un ancien village d'Iroquoiens du Saint-Laurent situé à Saint-Anicet au sud-ouest de Salaberry-de-Valleyfield",
+      "address": ["Huntingdon, Québec", 
+                        "https://www.wikidata.org/wiki/Q141764"],
+      "latitude": 45.08333333,
+      "longitude": -74.16666667,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q135953344",
+      "alternative": "Site Historique de la Grosse Île",
+      "description": "Site historique insulaire, fortement associé à l'histoire de l'immigration irlandaise au Québec et au Canada, et qui fut à compter de 1832 le site de mise en quarantaine d'immigrants souffrant de choléra",
+      "address": ["Grosse Île, Québec", 
+                        "https://www.wikidata.org/wiki/Q3117068"],
+      "latitude": 47.61666667,
+      "longitude": -61.51666667,
+      "isAccessibleForFree": "true"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q2881993",
+      "alternative": "Site Historique du Banc-de-Pêche-de-Paspébiac",
+      "description": "Lieu historique national du Canada et site patrimonial lié à la pêche",
+      "address": ["Paspébiac, Québec", 
+                        "https://www.wikidata.org/wiki/Q141663"],
+      "latitude": 48.0333,
+      "longitude": -65.25,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q9495",
+      "alternative": "Site Historique Maritime de la Pointe-au-Père",
+      "description": "Complexe muséal anciennement connu sour le nom de Musée de la mer, situé sur une pointe avancée dans le fleuve Saint-Laurent, la pointe au Père, où se trouvait jadis la station des pilotes du Saint-Laurent, et où se trouvent actuellement le quai et le phare de l'ancienne municipalité de Pointe-au-Père",
+      "address": ["Rimouski, Québec", 
+                        "https://www.wikidata.org/wiki/Q1336"],
+      "latitude": 48.45,
+      "longitude": -68.53333333,
+      "isAccessibleForFree": "true"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q957700",
+      "alternative": "St. Andrews By-the-Sea",
+      "description": "Lieu historique national du Canada, ville côtière qui présente de nombreuses caractéristiques d'une colonie britannique typique du XVIIIe siècle, notamment son tracé en damier d'origine avec sa place du marché et son architecture classique",
+      "address": ["St. Andrews, Nouveau-Brunswick", 
+                        "https://www.wikidata.org/wiki/Q957700"],
+      "latitude": 45.07398889,
+      "longitude": -67.05208889,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q7587773",
+      "alternative": "St. Dunstan's Basilica",
+      "description": "Cathédrale du docèse catholique romain de Charlottetown, de style néogothique",
+      "address": ["Charlottetown, Île-du-Prince-Édouard", 
+                        "https://www.wikidata.org/wiki/Q2127"],
+      "latitude": 46.23527778,
+      "longitude": -63.12666667,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q2936024",
+      "alternative": "St. Peter's Canal",
+      "description": "Canal historique reliant le lac Bras d’Or à l’océan Atlantique, dans l’île du Cap-Breton, qui traverse un isthme que les Micmacs et les Acadiens utilisaient déjà comme portage et où se trouve aujourd'hui le village de Saint-Pierre",
+      "address": ["Saint-Pierre, Nouvelle-Écosse", 
+                        "https://www.wikidata.org/wiki/Q3463205"],
+      "latitude": 45.664,
+      "longitude": -60.8945,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q7534850",
+      "alternative": "Station de Ski Bromont",
+      "description": "Station de ski familiale sur les pentes du Mont Brome, du Mont Spruce et du Pic du Chevreuil, le plus grand centre de ski alpin éclairé en Amérique du Nord",
+      "address": ["Bromont, Québec", 
+                        "https://www.wikidata.org/wiki/Q141983"],
+      "latitude": 45.3167,
+      "longitude": -72.65,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q1231413",
+      "alternative": "Station Mont-Sainte-Anne",
+      "description": "Station de ski et randonnée qui accueille depuis 1966 des compétitions internationales de ski alpin et de vélo de montagne",
+      "address": ["Beaupré, Québec", 
+                        "https://www.wikidata.org/wiki/Q139027"],
+      "latitude": 47.05,
+      "longitude": -70.9,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q1422693",
+      "alternative": "Terra Nova National Park",
+      "description": "Parc naturel de Terre-Neuve-et-Labrador, qui comprend le fjord Newman et la rive nord du fjord Clode",
+      "address": ["Glovertown, Terre-Neuve-et-Labrador", 
+                        "https://www.wikidata.org/wiki/Q5572195"],
+      "latitude": 48.66666667,
+      "longitude": -54.05,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q3527532",
+      "alternative": "Théâtre Petit Champlain",
+      "description": "Salle de spectacle intimiste située sur la rue du Petit-Champlain, dans la Basse-Ville du Vieux-Québec",
+      "address": ["Québec, Québec", 
+                        "https://www.wikidata.org/wiki/Q2145"],
+      "latitude": 46.816111,
+      "longitude": -71.224167,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q636823",
+      "alternative": "Thousand Islands National Park",
+      "description": "Archipel historique du sud de l'Ontario constitué de 21 îles et de nombreux îlots ainsi que de trois zones situées sur la terre ferme",
+      "address": ["Gananoque, Ontario", 
+                        "https://www.wikidata.org/wiki/Q1208051"],
+      "latitude": 44.33333333,
+      "longitude": -76.16666667,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q3528334",
+      "alternative": "Tignish Shore",
+      "description": "Plage et réserve faunique",
+      "address": ["Tignish, Île-du-Prince-Édouard", 
+                        "https://www.wikidata.org/wiki/Q1295698"],
+      "latitude": 46.9505,
+      "longitude": -64.0336,
+      "isAccessibleForFree": "true"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q248110",
+      "alternative": "Toronto Islands",
+      "description": "Archipel comptant 15 petites îles situées à 1,6 kilomètre de distance au sud du centre-ville de Toronto, sur le lac Ontario, destination populaire de récréation, avec les promenades dans le secteur résidentiel, le parc d'attractions Centreville, des jardins anglais, ainsi que des plages",
+      "address": ["Toronto, Ontario", 
+                        "https://www.wikidata.org/wiki/Q172"],
+      "latitude": 43.67027778,
+      "longitude": -79.38666667,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q142082",
+      "alternative": "Tremblant",
+      "description": "Centre de villégiature situé dans la région des Laurentides, au Québec, comprenant une station de ski sur le Montr Tremblant, l'un des plus hauts sommets du massif des Laurentides",
+      "address": ["Mont-Tremblant, Québec", 
+                        "https://www.wikidata.org/wiki/Q142082"],
+      "latitude": 46.1167,
+      "longitude": -74.6,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q3553367",
+      "alternative": "Val-David",
+      "description": "Municipalité situé dans la région des Laurentides comprenant le parc régional Val-David-Val-Morin",
+      "address": ["Val-David, Québec", 
+                        "https://www.wikidata.org/wiki/Q3553367"],
+      "latitude": 46.03333333,
+      "longitude": -74.21666667,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q1667428",
+      "alternative": "Val-Morin",
+      "description": "Municipalité située dans les montagnes des Laurentides, le long de la rivière du Nord et sur les rives du lac Raymond, proposant des activités de plein air et de randonnée",
+      "address": ["Val-Morin, Québec", 
+                        "https://www.wikidata.org/wiki/Q1667428"],
+      "latitude": 46,
+      "longitude": -74.18333333,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q7926929",
+      "alternative": "Victoria Park",
+      "description": "Parc avec chutes et sentiers",
+      "address": ["Truro, Nouvelle-Écosse", 
+                        "https://www.wikidata.org/wiki/Q283064"],
+      "latitude": 45.36472222,
+      "longitude": -63.28,
+      "isAccessibleForFree": "true"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q437955",
+      "alternative": "Vieux-Port de Montréal",
+      "description": "Port historique de la ville de Montréal, situé sur la berge nord du fleuve Saint-Laurent, et s'étendant sur plus de deux kilomètres au sud du Vieux-Montréal",
+      "address": ["Montréal, Québec", 
+                        "https://www.wikidata.org/wiki/Q340"],
+      "latitude": 45.5033426,
+      "longitude": -73.5868411,
+      "isAccessibleForFree": "true"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q2936976",
+      "alternative": "Village de Cap-à-l'Aigle",
+      "description": "Village côtier historique compris dans le territoire La Malbaie, dans Charlevoix",
+      "address": ["La Malbaie, Québec", 
+                        "https://www.wikidata.org/wiki/Q142113"],
+      "latitude": 47.65,
+      "longitude": -70.15,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q3553370",
+      "alternative": "Village Historique Val-Jalbert",
+      "description": "Village reconstitué de l'époque industrielle",
+      "address": ["Chambord, Québec", 
+                        "https://www.wikidata.org/wiki/Q1060726"],
+      "latitude": 48.4333,
+      "longitude": -72.0667,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q3559008",
+      "alternative": "Village Québécois d'Antan",
+      "description": "Site touristique illustrant la vie au Québec au XIXe siècle",
+      "address": ["Drummondville, Québec", 
+                        "https://www.wikidata.org/wiki/Q141940"],
+      "latitude": 45.88333333,
+      "longitude": -72.48333333,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q8032223",
+      "alternative": "Wood Islands Lighthouse",
+      "description": "Phare historique construit par Donald MacMillan situé sur la côte sud-est de l'Île-du-Prince-Édouard",
+      "address": ["Wood Islands, Île-du-Prince-Édouard", 
+                        "https://www.wikidata.org/wiki/Q3569815"],
+      "latitude": 45.9661,
+      "longitude": -62.751,
+      "isAccessibleForFree": "false"
+      
+    },
+    {
+      "@id": "https://www.wikidata.org/wiki/Q3576020",
+      "alternative": "Zoo de Granby",
+      "description": "Zoo et parc animalier",
+      "address": ["Granby, Québec", 
+                        "https://www.wikidata.org/wiki/Q141881"],
+      "latitude": 45.4,
+      "longitude": -72.73333333,
+      "isAccessibleForFree": "false"
+      
+    }
+  ]
+}
