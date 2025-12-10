@@ -1,0 +1,664 @@
+{
+ "@context": {
+    "title": "http://purl.org/dc/terms/title",
+    "name" : "https://schema.org/name",
+    "start-date": "https://schema.org/startDate",
+    "end-date": "https://schema.org/endDate",
+    "location": "https://schema.org/location",
+    "spatial": "http://purl.org/dc/terms/spatial",
+    "isReferencedBy": "http://purl.org/dc/terms/isReferencedBy",
+    "url": "https://schema.org/url",
+    "organizer": "https://schema.org/organizer"
+  },
+
+  "@graph" : [
+
+
+    {
+      "@id" : "https://www.wikidata.org/wiki/Q129448700",
+      "@type" : "Event",
+      "title" : "Celtic Colours International Festival",
+      "name" : "Celtic Colours International Festival",
+      "start-date" : "2025-10-10T00:00:00Z",
+      "end-date" : "2025-10-18T00:00:00Z",
+      "location" : {
+          "@type" : "Place",
+          "name" : "Cabot Trail / Cape Breton Highlands Park",
+          "url": "https://www.wikidata.org/wiki/Q642700"
+          },
+      "spatial" : "https://www.wikidata.org/wiki/Q1034291",
+      "isReferencedBy" : "https://celtic-colours.com",
+      "organizer" : "Eilidh Fraser"
+    }
+,
+    {
+      "@id" : "https://www.wikidata.org/wiki/Q5055010",
+      "@type" : "Event",
+      "title" : "Cavendish Beach Music Festival",
+      "name" : "Cavendish Beach Music Festival",
+      "start-date" : "2025-07-10T00:00:00Z",
+      "end-date" : "2025-07-12T00:00:00Z",
+      "location" : {
+          "@type" : "Place",
+          "name" : "Cavendish Beach",
+          "url": "https://www.wikidata.org/wiki/Q5055009"
+          },
+      "spatial" : "https://www.wikidata.org/wiki/Q2943286",
+      "isReferencedBy" : "https://ferries.ca",
+      "organizer" : "Emma MacLeod"
+    }
+,
+    {
+      "@id" : "https://sommofest.com/",
+      "@type" : "Event",
+      "title" : "SOMMO Festival 2025",
+      "name" : "SOMMO Festival 2025",
+      "start-date" : "2025-09-13T00:00:00Z",
+      "end-date" : "2025-09-14T00:00:00Z",
+      "location" : {
+          "@type" : "Place",
+          "name" : "Green Gables Heritage Place",
+          "url": "https://www.wikidata.org/wiki/Q1109932"
+          },
+      "spatial" : "https://www.wikidata.org/wiki/Q2943286",
+      "isReferencedBy" : "https://sommofest.com",
+      "organizer" : "Emma MacLeod"
+    }
+,
+    {
+      "@id" : "https://www.sussexfundyfest.com/",
+      "@type" : "Event",
+      "title" : "Sussex Fundy Fest",
+      "name" : "Sussex Fundy Fest",
+      "start-date" : "2025-07-18T00:00:00Z",
+      "end-date" : "2025-07-19T00:00:00Z",
+      "location" : {
+          "@type" : "Place",
+          "name" : "Fundy National Park",
+          "url": "https://www.wikidata.org/wiki/Q1474238"
+          },
+      "spatial" : "https://www.wikidata.org/wiki/Q2645708",
+      "isReferencedBy" : "https://todocanada.ca",
+      "organizer" : "Samuel Robichaud"
+    }
+,
+    {
+      "@id" : "https://tvoysterfest.ca/index.htm",
+      "@type" : "Event",
+      "title" : "Tyne Valley Oyster Festival",
+      "name" : "Tyne Valley Oyster Festival",
+      "start-date" : "2025-07-28T00:00:00Z",
+      "end-date" : "2025-08-03T00:00:00Z",
+      "location" : {
+          "@type" : "Place",
+          "name" : "Confederation Bridge",
+          "url": "https://www.wikidata.org/wiki/Q865076"
+          },
+      "spatial" : "https://www.wikidata.org/wiki/Q2910716",
+      "isReferencedBy" : "https://peiae.ca",
+      "organizer" : "Heather Doucette"
+    }
+,
+    {
+      "@id" : "https://confederationcentre.com/festival26/",
+      "@type" : "Event",
+      "title" : "Saison théâtrale 2025",
+      "name" : "Saison théâtrale 2025",
+      "start-date" : "2025-05-01T00:00:00Z",
+      "end-date" : "2025-11-30T00:00:00Z",
+      "location" : {
+          "@type" : "Place",
+          "name" : "Confederation Centre of the Arts",
+          "url": "https://www.wikidata.org/wiki/Q5159778"
+          },
+      "spatial" : "https://www.wikidata.org/wiki/Q2127",
+      "isReferencedBy" : "https://confederationcentre.com",
+      "organizer" : "Zoé Tremblay"
+    }
+,
+    {
+      "@id" : "https://www.pridepei.ca/",
+      "@type" : "Event",
+      "title" : "PEI Pride Week",
+      "name" : "PEI Pride Week",
+      "start-date" : "2025-07-25T00:00:00Z",
+      "end-date" : "2025-08-03T00:00:00Z",
+      "location" : {
+          "@type" : "Place",
+          "name" : "Peake’s Wharf",
+          "url": "https://www.wikidata.org/wiki/Q60680755"
+          },
+      "spatial" : "https://www.wikidata.org/wiki/Q2127",
+      "isReferencedBy" : "https://todocanada.ca",
+      "organizer" : "Alex Kim"
+    }
+,
+    {
+      "@id" : "https://www.wikidata.org/wiki/Q2403564",
+      "@type" : "Event",
+      "title" : "Festival Musique du Bout du Monde",
+      "name" : "Festival Musique du Bout du Monde",
+      "start-date" : "2025-08-07T00:00:00Z",
+      "end-date" : "2025-08-10T00:00:00Z",
+      "location" : {
+          "@type" : "Place",
+          "name" : "Gaspé (Parc Forillon)",
+          "url": "https://www.wikidata.org/wiki/Q1437338"
+          },
+      "spatial" : "https://www.wikidata.org/wiki/Q141903",
+      "isReferencedBy" : "https://musiqueduboutdumonde.com/",
+      "organizer" : "Élodie Caron"
+    }
+,
+    {
+      "@id" : "https://nstattoo.ca/",
+      "@type" : "Event",
+      "title" : "Nova Scotia International Tattoo",
+      "name" : "Nova Scotia International Tattoo",
+      "start-date" : "2025-07-01T00:00:00Z",
+      "end-date" : "2025-07-08T00:00:00Z",
+      "location" : {
+          "@type" : "Place",
+          "name" : "Halifax Citadel Historic Site",
+          "url": "https://www.wikidata.org/wiki/Q22589543"
+          },
+      "spatial" : "https://www.wikidata.org/wiki/Q2141",
+      "isReferencedBy" : "https://nstattoo.ca",
+      "organizer" : "Bryan Osei-Mensah"
+    }
+,
+    {
+      "@id" : "https://www.wikidata.org/wiki/Q109535174",
+      "@type" : "Event",
+      "title" : "Halifax Busker Festival",
+      "name" : "Halifax Busker Festival",
+      "start-date" : "2025-07-30T00:00:00Z",
+      "end-date" : "2025-08-04T00:00:00Z",
+      "location" : {
+          "@type" : "Place",
+          "name" : "Public Gardens Halifax",
+          "url": "https://www.wikidata.org/wiki/Q4901477"
+          },
+      "spatial" : "https://www.wikidata.org/wiki/Q2141",
+      "isReferencedBy" : "https://novascotia.com",
+      "organizer" : "Emily LeBlanc"
+    }
+,
+    {
+      "@id" : "https://www.wikidata.org/wiki/Q18348060",
+      "@type" : "Event",
+      "title" : "Halifax Jazz Festival",
+      "name" : "Halifax Jazz Festival",
+      "start-date" : "2025-07-08T00:00:00Z",
+      "end-date" : "2025-07-13T00:00:00Z",
+      "location" : {
+          "@type" : "Place",
+          "name" : "Maritime Museum of the Atlantic",
+          "url": "https://www.wikidata.org/wiki/Q6765824"
+          },
+      "spatial" : "https://www.wikidata.org/wiki/Q2141",
+      "isReferencedBy" : "https://halifaxjazzfestival.ca",
+      "organizer" : "Emily LeBlanc"
+    }
+,
+    {
+      "@id" : "https://www.wikidata.org/wiki/Q133254327",
+      "@type" : "Event",
+      "title" : "Fundy Sea Shanty Festival",
+      "name" : "Fundy Sea Shanty Festival",
+      "start-date" : "2025-08-08T00:00:00Z",
+      "end-date" : "2025-08-10T00:00:00Z",
+      "location" : {
+          "@type" : "Place",
+          "name" : "Hopewell Rocks",
+          "url": "https://www.wikidata.org/wiki/Q1627589"
+          },
+      "spatial" : "https://www.wikidata.org/wiki/Q5900322",
+      "isReferencedBy" : "https://tourismnewbrunswick.ca",
+      "organizer" : "Liam Campbell"
+    }
+,
+    {
+      "@id" : "https://www.folkharbour.com/",
+      "@type" : "Event",
+      "title" : "Lunenburg Folk Harbour Festival",
+      "name" : "Lunenburg Folk Harbour Festival",
+      "start-date" : "2025-08-08T00:00:00Z",
+      "end-date" : "2025-08-11T00:00:00Z",
+      "location" : {
+          "@type" : "Place",
+          "name" : "Lunenburg Historic District",
+          "url": "https://www.wikidata.org/wiki/Q6704222"
+          },
+      "spatial" : "https://www.wikidata.org/wiki/Q105441",
+      "isReferencedBy" : "https://folkharbour.com",
+      "organizer" : "Fiona MacKenzie"
+    }
+,
+    {
+      "@id" : "https://tourismenouveaubrunswick.ca/festivals-evenements/Miramichi-Rockin-River-Fest",
+      "@type" : "Event",
+      "title" : "Rock & Roll Festival",
+      "name" : "Rock & Roll Festival",
+      "start-date" : "2025-07-25T00:00:00Z",
+      "end-date" : "2025-07-27T00:00:00Z",
+      "location" : {
+          "@type" : "Place",
+          "name" : "Beaubears Island",
+          "url": "https://www.wikidata.org/wiki/Q3593024"
+          },
+      "spatial" : "https://www.wikidata.org/wiki/Q1348913",
+      "isReferencedBy" : "https://miramichirockandroll.com",
+      "organizer" : "Maya Léger"
+    }
+,
+    {
+      "@id" : "https://www.wikidata.org/wiki/Q614639",
+      "@type" : "Event",
+      "title" : "Festival International de Jazz",
+      "name" : "Festival International de Jazz",
+      "start-date" : "2025-06-26T00:00:00Z",
+      "end-date" : "2025-07-05T00:00:00Z",
+      "location" : {
+          "@type" : "Place",
+          "name" : "Vieux-Port de Montréal",
+          "url": "https://www.wikidata.org/wiki/Q437955"
+          },
+      "spatial" : "https://www.wikidata.org/wiki/Q340",
+      "isReferencedBy" : "https://montrealjazzfest.com",
+      "organizer" : "Fatoumata Diallo"
+    }
+,
+    {
+      "@id" : "https://www.wikidata.org/wiki/Q3850493",
+      "@type" : "Event",
+      "title" : "Les Francos de Montréal",
+      "name" : "Les Francos de Montréal",
+      "start-date" : "2025-06-13T00:00:00Z",
+      "end-date" : "2025-06-22T00:00:00Z",
+      "location" : {
+          "@type" : "Place",
+          "name" : "Basilique Notre-Dame / Vieux-Montréal",
+          "url": "https://www.wikidata.org/wiki/Q887686"
+          },
+      "spatial" : "https://www.wikidata.org/wiki/Q340",
+      "isReferencedBy" : "https://francosmontreal.com",
+      "organizer" : "Antoine Morin"
+    }
+,
+    {
+      "@id" : "https://www.wikidata.org/wiki/Q2033298",
+      "@type" : "Event",
+      "title" : "Osheaga Festival Musique & Arts",
+      "name" : "Osheaga Festival Musique & Arts",
+      "start-date" : "2025-08-01T00:00:00Z",
+      "end-date" : "2025-08-03T00:00:00Z",
+      "location" : {
+          "@type" : "Place",
+          "name" : "Parc Jean-Drapeau / Biosphère",
+          "url": "https://www.wikidata.org/wiki/Q864789"
+          },
+      "spatial" : "https://www.wikidata.org/wiki/Q340",
+      "isReferencedBy" : "https://osheaga.com",
+      "organizer" : "Sarah Papadopoulos"
+    }
+,
+    {
+      "@id" : "https://example.org/id/festival-des-couleurs-tremblant-2025",
+      "@type" : "Event",
+      "title" : "Festival des Couleurs",
+      "name" : "Festival des Couleurs",
+      "start-date" : "2025-09-01T00:00:00Z",
+      "end-date" : "2025-09-30T00:00:00Z",
+      "location" : {
+          "@type" : "Place",
+          "name" : "Mont-Tremblant",
+          "url": "https://www.wikidata.org/wiki/Q142082"
+          },
+      "spatial" : "https://www.wikidata.org/wiki/Q142082",
+      "isReferencedBy" : "https://tremblant.ca",
+      "organizer" : "Louis Gauthier"
+    }
+,
+    {
+      "@id" : "https://www.wikidata.org/wiki/Q24190312",
+      "@type" : "Event",
+      "title" : "Winter Festival of Lights & Fireworks Series",
+      "name" : "Winter Festival of Lights & Fireworks Series",
+      "start-date" : "2025-01-01T00:00:00Z",
+      "end-date" : "2026-01-04T00:00:00Z",
+      "location" : {
+          "@type" : "Place",
+          "name" : "Niagara Falls Park",
+          "url": "https://www.wikidata.org/wiki/Q274120"
+          },
+      "spatial" : "https://www.wikidata.org/wiki/Q274120",
+      "isReferencedBy" : "https://niagaraparks.com",
+      "organizer" : "Sophia Martinez"
+    }
+,
+    {
+      "@id" : "https://www.wikidata.org/wiki/Q2880385",
+      "@type" : "Event",
+      "title" : "Winterlude / Bal de Neige",
+      "name" : "Winterlude / Bal de Neige",
+      "start-date" : "2025-01-31T00:00:00Z",
+      "end-date" : "2025-02-17T00:00:00Z",
+      "location" : {
+          "@type" : "Place",
+          "name" : "Ottawa (Parliament Hill)",
+          "url": "https://www.wikidata.org/wiki/Q1589289"
+          },
+      "spatial" : "https://www.wikidata.org/wiki/Q1930",
+      "isReferencedBy" : "https://canada.ca/winterlude",
+      "organizer" : "Olivier Bourassa"
+    }
+,
+    {
+      "@id" : "https://www.wikidata.org/wiki/Q4212104",
+      "@type" : "Event",
+      "title" : "Canadian Tulip Festival",
+      "name" : "Canadian Tulip Festival",
+      "start-date" : "2025-05-10T00:00:00Z",
+      "end-date" : "2025-05-18T00:00:00Z",
+      "location" : {
+          "@type" : "Place",
+          "name" : "Ottawa",
+          "url": "https://www.wikidata.org/wiki/Q1930"
+          },
+      "spatial" : "https://www.wikidata.org/wiki/Q1930",
+      "isReferencedBy" : "https://tulipfestival.ca",
+      "organizer" : "Grace Okafor"
+    }
+,
+    {
+      "@id" : "https://www.wikidata.org/wiki/Q3357759",
+      "@type" : "Event",
+      "title" : "RBC Ottawa Bluesfest",
+      "name" : "RBC Ottawa Bluesfest",
+      "start-date" : "2025-07-10T00:00:00Z",
+      "end-date" : "2025-07-20T00:00:00Z",
+      "location" : {
+          "@type" : "Place",
+          "name" : "Ottawa",
+          "url": "https://www.wikidata.org/wiki/Q1930"
+          },
+      "spatial" : "https://www.wikidata.org/wiki/Q1930",
+      "isReferencedBy" : "https://ottawabluesfest.ca",
+      "organizer" : "Lucas Chan"
+    }
+,
+    {
+      "@id" : "https://www.wikidata.org/wiki/Q55597860",
+      "@type" : "Event",
+      "title" : "Les Percéides",
+      "name" : "Les Percéides",
+      "start-date" : "2025-09-25T00:00:00Z",
+      "end-date" : "2025-09-27T00:00:00Z",
+      "location" : {
+          "@type" : "Place",
+          "name" : "Percé (Parc Bonaventure-Rocher-Percé)",
+          "url": "https://www.wikidata.org/wiki/Q745054"
+          },
+      "spatial" : "https://www.wikidata.org/wiki/Q141991",
+      "isReferencedBy" : "https://perceides.ca/",
+      "organizer" : "Miguel Martel"
+    }
+,
+    {
+      "@id" : "https://www.wikidata.org/wiki/Q35301",
+      "@type" : "Event",
+      "title" : "Carnaval de Québec",
+      "name" : "Carnaval de Québec",
+      "start-date" : "2025-01-31T00:00:00Z",
+      "end-date" : "2025-02-16T00:00:00Z",
+      "location" : {
+          "@type" : "Place",
+          "name" : "Château Frontenac",
+          "url": "https://www.wikidata.org/wiki/Q745964"
+          },
+      "spatial" : "https://www.wikidata.org/wiki/Q2145",
+      "isReferencedBy" : "https://carnaval.qc.ca",
+      "organizer" : "Jean-Philippe Savard"
+    }
+,
+    {
+      "@id" : "https://www.feq.ca/fr",
+      "@type" : "Event",
+      "title" : "Festival d’été de Québec",
+      "name" : "Festival d’été de Québec",
+      "start-date" : "2025-07-03T00:00:00Z",
+      "end-date" : "2025-07-13T00:00:00Z",
+      "location" : {
+          "@type" : "Place",
+          "name" : "Plaines d’Abraham",
+          "url": "https://www.wikidata.org/wiki/Q2726825"
+          },
+      "spatial" : "https://www.wikidata.org/wiki/Q2145",
+      "isReferencedBy" : "https://feq.ca",
+      "organizer" : "Carla Bouchard-Nguyen"
+    }
+,
+    {
+      "@id" : "https://www.wikidata.org/wiki/Q3092912",
+      "@type" : "Event",
+      "title" : "Fêtes de la Nouvelle-France",
+      "name" : "Fêtes de la Nouvelle-France",
+      "start-date" : "2025-08-01T00:00:00Z",
+      "end-date" : "2025-08-04T00:00:00Z",
+      "location" : {
+          "@type" : "Place",
+          "name" : "Fortifications de Québec",
+          "url": "https://www.wikidata.org/wiki/Q27675579"
+          },
+      "spatial" : "https://www.wikidata.org/wiki/Q2145",
+      "isReferencedBy" : "https://nouvellefrance.qc.ca",
+      "organizer" : "Nicolas Beaulieu"
+    }
+,
+    {
+      "@id" : "https://www.wikidata.org/wiki/Q9348113",
+      "@type" : "Event",
+      "title" : "Summer Music Festival (Fredericton)",
+      "name" : "Summer Music Festival (Fredericton)",
+      "start-date" : "2025-08-04T00:00:00Z",
+      "end-date" : "2025-08-16T00:00:00Z",
+      "location" : {
+          "@type" : "Place",
+          "name" : "Kouchibouguac National Park",
+          "url": "https://www.wikidata.org/wiki/Q862260"
+          },
+      "spatial" : "https://www.wikidata.org/wiki/Q3431443",
+      "isReferencedBy" : "https://nbsummermusic.ca",
+      "organizer" : "Ravi Deshmukh"
+    }
+,
+    {
+      "@id" : "https://www.feq.ca/fr",
+      "@type" : "Event",
+      "title" : "Gros Morne Theatre Festival",
+      "name" : "Gros Morne Theatre Festival",
+      "start-date" : "2025-06-04T00:00:00Z",
+      "end-date" : "2025-09-21T00:00:00Z",
+      "location" : {
+          "@type" : "Place",
+          "name" : "Gros Morne National Park",
+          "url": "https://www.wikidata.org/wiki/Q257598"
+          },
+      "spatial" : "https://www.wikidata.org/wiki/Q3438021",
+      "isReferencedBy" : "https://theatrenewfoundland.com",
+      "organizer" : "Aiden Ryan"
+    }
+,
+    {
+      "@id" : "https://www.whiskynb.ca/",
+      "@type" : "Event",
+      "title" : "NB Spirits Festival",
+      "name" : "NB Spirits Festival",
+      "start-date" : "2025-11-18T00:00:00Z",
+      "end-date" : "2025-11-22T00:00:00Z",
+      "location" : {
+          "@type" : "Place",
+          "name" : "Reversing Falls Rapids",
+          "url": "https://www.wikidata.org/wiki/Q2967745"
+          },
+      "spatial" : "https://www.wikidata.org/wiki/Q203403",
+      "isReferencedBy" : "https://nbdistillers.ca",
+      "organizer" : "Colin Fitzgerald"
+    }
+,
+    {
+      "@id" : "https://www.area506.ca/festival",
+      "@type" : "Event",
+      "title" : "Area 506 Festival 2025",
+      "name" : "Area 506 Festival 2025",
+      "start-date" : "2025-08-01T00:00:00Z",
+      "end-date" : "2025-08-03T00:00:00Z",
+      "location" : {
+          "@type" : "Place",
+          "name" : "Saint John (Carleton Tower)",
+          "url": "https://www.wikidata.org/wiki/Q3533130"
+          },
+      "spatial" : "https://www.wikidata.org/wiki/Q203403",
+      "isReferencedBy" : "https://area506.ca",
+      "organizer" : "Isabelle Duguay"
+    }
+,
+    {
+      "@id" : "https://www.wikidata.org/wiki/Q3070863",
+      "@type" : "Event",
+      "title" : "Festival Western de St-Tite",
+      "name" : "Festival Western de St-Tite",
+      "start-date" : "2025-09-05T00:00:00Z",
+      "end-date" : "2025-09-14T00:00:00Z",
+      "location" : {
+          "@type" : "Place",
+          "name" : "St-Tite (Mauricie)",
+          "url": "https://www.wikidata.org/wiki/Q142386"
+          },
+      "spatial" : "https://www.wikidata.org/wiki/Q141980",
+      "isReferencedBy" : "https://festivalwestern.com",
+      "organizer" : "Rachel Bouchard"
+    }
+,
+    {
+      "@id" : "https://nlfolk.com/the-newfoundland-and-labrador-folk-festival-digital-edition-is-coming-up/",
+      "@type" : "Event",
+      "title" : "NL Folk Festival",
+      "name" : "NL Folk Festival",
+      "start-date" : "2025-07-11T00:00:00Z",
+      "end-date" : "2025-07-13T00:00:00Z",
+      "location" : {
+          "@type" : "Place",
+          "name" : "Signal Hill Historic Site",
+          "url": "https://www.wikidata.org/wiki/Q245680"
+          },
+      "spatial" : "https://www.wikidata.org/wiki/Q2082",
+      "isReferencedBy" : "https://nlfolk.com",
+      "organizer" : "Moira O’Reilly"
+    }
+,
+    {
+      "@id" : "https://georgestreetlive.ca/festival/",
+      "@type" : "Event",
+      "title" : "George Street Festival",
+      "name" : "George Street Festival",
+      "start-date" : "2025-07-31T00:00:00Z",
+      "end-date" : "2025-08-06T00:00:00Z",
+      "location" : {
+          "@type" : "Place",
+          "name" : "George Street (St. John’s)",
+          "url": "https://www.wikidata.org/wiki/Q5544897"
+          },
+      "spatial" : "https://www.wikidata.org/wiki/Q2082",
+      "isReferencedBy" : "https://georgestreetlive.ca",
+      "organizer" : "Devon Chowdhury"
+    }
+,
+    {
+      "@id" : "https://www.peiae.ca/tignish",
+      "@type" : "Event",
+      "title" : "Irish Moss Festival",
+      "name" : "Irish Moss Festival",
+      "start-date" : "2025-06-27T00:00:00Z",
+      "end-date" : "2025-07-01T00:00:00Z",
+      "location" : {
+          "@type" : "Place",
+          "name" : "Tignish Shore",
+          "url": "https://www.wikidata.org/wiki/Q3528334"
+          },
+      "spatial" : "https://www.wikidata.org/wiki/Q1295698",
+      "isReferencedBy" : "https://peiae.ca",
+      "organizer" : "Patrick O’Hanlon"
+    }
+,
+    {
+      "@id" : "https://www.wikidata.org/wiki/Q3069874",
+      "@type" : "Event",
+      "title" : "Toronto Caribbean Carnival (Caribana)",
+      "name" : "Toronto Caribbean Carnival (Caribana)",
+      "start-date" : "2025-07-31T00:00:00Z",
+      "end-date" : "2025-08-03T00:00:00Z",
+      "location" : {
+          "@type" : "Place",
+          "name" : "Toronto (CN Tower / Ripley’s)",
+          "url": "https://www.wikidata.org/wiki/Q134883"
+          },
+      "spatial" : "https://www.wikidata.org/wiki/Q172",
+      "isReferencedBy" : "https://torontocarnival.ca",
+      "organizer" : "Tanya Williams-Brown"
+    }
+,
+    {
+      "@id" : "https://www.wikidata.org/wiki/Q390018",
+      "@type" : "Event",
+      "title" : "Toronto International Film Festival (TIFF)",
+      "name" : "Toronto International Film Festival (TIFF)",
+      "start-date" : "2025-09-04T00:00:00Z",
+      "end-date" : "2025-09-14T00:00:00Z",
+      "location" : {
+          "@type" : "Place",
+          "name" : "Toronto (Downtown / ROM / Casa Loma)",
+          "url": "https://www.wikidata.org/wiki/Q172"
+          },
+      "spatial" : "https://www.wikidata.org/wiki/Q172",
+      "isReferencedBy" : "https://tiff.net",
+      "organizer" : "David Nguyen"
+    }
+,
+    {
+      "@id" : "https://www.wikidata.org/wiki/Q857399",
+      "@type" : "Event",
+      "title" : "Canadian National Exhibition",
+      "name" : "Canadian National Exhibition",
+      "start-date" : "2025-08-15T00:00:00Z",
+      "end-date" : "2025-09-01T00:00:00Z",
+      "location" : {
+          "@type" : "Place",
+          "name" : "Toronto (CNE Grounds)",
+          "url": "https://www.wikidata.org/wiki/Q857399"
+          },
+      "spatial" : "https://www.wikidata.org/wiki/Q172",
+      "isReferencedBy" : "https://theex.com",
+      "organizer" : "Chantal Diouf"
+    }
+,
+    {
+      "@id" : "https://www.wikidata.org/wiki/Q4875855",
+      "@type" : "Event",
+      "title" : "Beaches International Jazz Festival",
+      "name" : "Beaches International Jazz Festival",
+      "start-date" : "2025-07-04T00:00:00Z",
+      "end-date" : "2025-07-27T00:00:00Z",
+      "location" : {
+          "@type" : "Place",
+          "name" : "Toronto Beaches",
+          "url": "https://www.wikidata.org/wiki/Q172"
+          },
+      "spatial" : "https://www.wikidata.org/wiki/Q172",
+      "isReferencedBy" : "https://beachesjazz.com",
+      "organizer" : "André Petrovic"
+    }
+
+  ]
+}
